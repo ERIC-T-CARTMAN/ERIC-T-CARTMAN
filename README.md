@@ -96,11 +96,6 @@ ${{\color{#fff1a1}{\text{ZOOPHILES }}}}$ ☁︎
 ${{\color{#FF557A}{\text{ABLEISTS }}}}$ ☁︎ 
 ${{\color{#55b2ff}{\text{HATEERSSS!! }}}}$
 <br>
-
-<br>
-
-${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$ 
-
 <br>
 
 </div>
