@@ -46,7 +46,7 @@ ${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$
 <br>
 <br>
 
-<p align="center"> <a href="https://github.com/pt-fandom"> <img src="https://github.com/user-attachments/assets/d888275f-a770-4fbf-b1f7-c20390f885e7"  align="right" width="27%" /></a></p>
+<p align="center"> <a href="https://github.com/pt-fandom"> <img src="https://github.com/user-attachments/assets/d888275f-a770-4fbf-b1f7-c20390f885e7"  align="right" width="15%" /></a></p>
 <br>
 <br>
 <div align="center"> 
