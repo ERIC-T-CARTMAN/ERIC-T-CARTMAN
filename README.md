@@ -18,9 +18,10 @@
 
 <div align="center">
   
-${{\color{#fff1a1}{\text{. ★ ─── =ᗢ= ─── ★ . }}}}$ 
+${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$ 
 
 <br>
+
 ${{\color{#fff1a1}{\text{CUTEST LITTLE BOY YOU'LL EVER MEET! }}}}$ ☁︎ 
 ${{\color{#FF557A}{\text{KYLE DNI YOU STUPID FUCK! }}}}$ ☁︎ 
 ${{\color{#55b2ff}\small{\textsf{Kidding......pls interact Kyle pls........... }}}}$ 
@@ -32,7 +33,15 @@ ${{\color{#55b2ff}{\text{OWNER OF }}}}$ <a href="https://github.com/pt-fandom">p
 ${{\color{#fff1a1}{\text{AROACE ノ TRANSMASC }}}}$ ☁︎ 
 ${{\color{#FF557A}{\text{I LOVE TO STUDY HISTORY!! }}}}$ ☁︎ 
 ${{\color{#55b2ff}{\text{CAT PERSON}}}}$
+<br>
 
+<br>
+
+${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$ 
+
+<br>
+
+</div>
 
 
 
