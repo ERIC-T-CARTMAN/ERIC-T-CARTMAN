@@ -105,7 +105,7 @@ ${{\color{#55b2ff}{\text{HATEERSSS!! }}}}$
 </p>
 
 <p align="center">
-<img src="ttps://github.com/user-attachments/assets/3a4a1128-cf8f-4ff2-ac2c-2eee94e7cff5" width="30%" />
-<img src="https://github.com/user-attachments/assets/79370440-1a96-4f7b-a258-dc787685fa7d" width="30%" />
-<img src="https://github.com/user-attachments/assets/95e7dc21-e842-40e1-ad77-57ff08ff4d71" width="30%" />
+<img src="https://github.com/user-attachments/assets/3a4a1128-cf8f-4ff2-ac2c-2eee94e7cff5" width="30%" />
+<img src="https://github.com/user-attachments/assets/b75bbcd7-c12f-400f-bfd6-c84cca35b51a" width="30%" />
+<img src="https://github.com/user-attachments/assets/95e7dc21-e842-40e1-ad77-57ff08ff4d71" width="20%" />
 
