@@ -23,7 +23,7 @@ ${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$
 <br>
 
 ${{\color{#fff1a1}{\text{CUTEST LITTLE BOY YOU'LL EVER MEET! }}}}$ ☁︎ 
-${{\color{#FF557A}{\text{KYLE DNI YOU STUPID FUCK! }}}}$ ☁︎ 
+${{\color{#FF557A}{\text{KYLE DNI YOU FUCK! }}}}$ ☁︎ 
 ${{\color{#55b2ff}\small{\textsf{Kidding......pls interact Kyle pls... }}}}$ 
 <br>
 ${{\color{#fff1a1}{\text{ERIC CARTMAN FICTKIN }}}}$ ☁︎ 
