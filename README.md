@@ -57,7 +57,34 @@ ${{\color{#C2A3A3}{\text{Oh, what's this? It's looking for recruitments for its 
 <br>
 ${{\color{#C2A3A3}{\text{How cute!! I think you should click on it if you're interested. Just saying.....}}}}$
 
-  
+  </div>
+<br>
 
+<p align="center"><img src="https://github.com/user-attachments/assets/78a3bce6-24eb-432e-ae53-426056f22fdd"  align="left" width="20%" /></p>
+
+<div align="center">
+  
+${{\color{#fff6c1}{\text{DO NOT INTERACT!!}}}}$ 
 
 <br>
+
+${{\color{#fff1a1}{\text{PROSHIPPERS / DARKSHIPPERS }}}}$ ☁︎ 
+${{\color{#FF557A}{\text{NEONAZIS }}}}$ ☁︎ 
+${{\color{#55b2ff}\small{\textsf{PEDOPHILES }}}}$ 
+<br>
+${{\color{#fff1a1}{\text{MAGA SUPPORTERS }}}}$ ☁︎ 
+${{\color{#FF557A}{\text{ZIONISTS }}}}$ ☁︎ 
+${{\color{#55b2ff}{\text{HOMOPHOBES / TRANSPHOBES }}}}$
+<br>
+${{\color{#fff1a1}{\text{ZOOPHILES }}}}$ ☁︎ 
+${{\color{#FF557A}{\text{ABLEISTS }}}}$ ☁︎ 
+${{\color{#55b2ff}{\text{HATEERSSS!! }}}}$
+<br>
+
+<br>
+
+${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$ 
+
+<br>
+
+</div>
