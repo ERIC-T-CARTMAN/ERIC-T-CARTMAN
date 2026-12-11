@@ -18,7 +18,7 @@
 
 <div align="center">
   
-${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$ 
+${{\color{#fff6c1}{\text{ABOUT ME}}}}$ 
 
 <br>
 
@@ -51,11 +51,11 @@ ${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$
 <br>
 <div align="right"> 
   
-  ${{\color{#FF557A}{\text{HOLY SHIT A WILD RACCOON!!!! QUICK GET IT AWAY! }}}}$
+  ${{\color{#d63062}{\text{HOLY SHIT A WILD RACCOON!!!! QUICK GET IT AWAY! }}}}$
   <br>
-${{\color{#fff1a1}{\text{Oh, what's this? It's looking for recruitments for its superhero team? }}}}$
+${{\color{#C2A3A3}{\text{Oh, what's this? It's looking for recruitments for its superhero team? }}}}$
 <br>
-${{\color{#55b2ff}{\text{How cute!! I think you should click on it if you're interested. Just saying.....}}}}$
+${{\color{#C2A3A3}{\text{How cute!! I think you should click on it if you're interested. Just saying.....}}}}$
 
   
 
