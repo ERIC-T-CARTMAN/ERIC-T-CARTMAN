@@ -16,11 +16,26 @@
 <br>
 <p align="center"><img src="https://github.com/user-attachments/assets/98bf9ad2-5fe8-40e5-af92-649c9fc6b5f1"  align="left" width="20%" /></p>
 
-<p align="left">
+<div align="center">
+  
+${{\color{#fff1a1}{\text{. ★ ─── =ᗢ= ─── ★ . }}}}$ 
 
-${{\color{#fff1a1}{\text{CUTEST LITTLE BOY YOU'LL EVER MEET! }}}}$ 
-${{\color{#FF557A}{\text{KYLE DNI YOU STUPID FUCK! }}}}$ 
+<br>
+${{\color{#fff1a1}{\text{CUTEST LITTLE BOY YOU'LL EVER MEET! }}}}$ ☁︎ 
+${{\color{#FF557A}{\text{KYLE DNI YOU STUPID FUCK! }}}}$ ☁︎ 
 ${{\color{#55b2ff}\small{\textsf{Kidding......pls interact Kyle pls........... }}}}$ 
+<br>
+${{\color{#fff1a1}{\text{ERIC CARTMAN FICTKIN }}}}$ ☁︎ 
+${{\color{#FF557A}{\text{CREEK, KYMAN, STYLE SHIPPER }}}}$ ☁︎ 
+${{\color{#55b2ff}{\text{OWNER OF }}}}$ <a href="https://github.com/pt-fandom">pt-fandom</a>
+<br>
+${{\color{#fff1a1}{\text{AROACE ノ TRANSMASC }}}}$ ☁︎ 
+${{\color{#FF557A}{\text{I LOVE TO STUDY HISTORY!! }}}}$ ☁︎ 
+${{\color{#55b2ff}{\text{CAT PERSON}}}}$
 
-</p>
+
+
+
+
+</div>
 
