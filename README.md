@@ -86,7 +86,7 @@ ${{\color{#fff6c1}{\text{DO NOT INTERACT!!}}}}$
 
 ${{\color{#fff1a1}{\text{PROSHIPPERS / DARKSHIPPERS }}}}$ ☁︎ 
 ${{\color{#FF557A}{\text{NEONAZIS }}}}$ ☁︎ 
-${{\color{#55b2ff}\small{\textsf{PEDOPHILES }}}}$ 
+${{\color{#55b2ff}{\textsf{PEDOPHILES }}}}$ 
 <br>
 ${{\color{#fff1a1}{\text{MAGA SUPPORTERS }}}}$ ☁︎ 
 ${{\color{#FF557A}{\text{ZIONISTS }}}}$ ☁︎ 
