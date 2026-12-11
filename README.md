@@ -53,7 +53,7 @@ ${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$
 ${{\color{#C2A3A3}{\text{Oh, what's this? It's looking for recruitments for its superhero team? }}}}$
 <br>
 ${{\color{#C2A3A3}{\text{How cute!! I think you should click on it if you're interested. Just saying.....}}}}$
-    <th><a href="https://github.com/pt-fandom"> <img src="https://github.com/user-attachments/assets/d888275f-a770-4fbf-b1f7-c20390f885e7" align="right" width="20%" /></a></th>
+    <th><a href="https://github.com/pt-fandom"> <img src="https://github.com/user-attachments/assets/d888275f-a770-4fbf-b1f7-c20390f885e7" width="20%" /></a></th>
   </tr>
 </table>
 </div>
@@ -61,19 +61,20 @@ ${{\color{#C2A3A3}{\text{How cute!! I think you should click on it if you're int
 <br>
 <br>
 
+<!--
 <p align="center"> <a href="https://github.com/pt-fandom"> <img src="https://github.com/user-attachments/assets/d888275f-a770-4fbf-b1f7-c20390f885e7"  align="right" width="15%" /></a></p>
 <br>
 <br>
 <div align="right"> 
-  
+  <!--
   ${{\color{#d63062}{\text{HOLY SHIT A WILD RACCOON!!!! QUICK GET IT AWAY! }}}}$
   <br>
 ${{\color{#C2A3A3}{\text{Oh, what's this? It's looking for recruitments for its superhero team? }}}}$
 <br>
 ${{\color{#C2A3A3}{\text{How cute!! I think you should click on it if you're interested. Just saying.....}}}}$
-
   </div>
 <br>
+-->
 
 <p align="center"><img src="https://github.com/user-attachments/assets/78a3bce6-24eb-432e-ae53-426056f22fdd"  align="left" width="20%" /></p>
 
