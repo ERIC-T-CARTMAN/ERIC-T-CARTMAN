@@ -50,6 +50,7 @@ ${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$
 <br>
 <br>
 <div align="center"> 
+  
   ${{\color{#FF557A}{\text{HOLY SHIT A WILD RACCOON!!!! QUICK GET IT AWAY! }}}}$
   <br>
 ${{\color{#fff1a1}{\text{Oh, what's this? It's looking for recruitments for its superhero team? }}}}$
@@ -60,5 +61,3 @@ ${{\color{#55b2ff}{\text{How cute!! I think you should click on it if you're int
 
 
 <br>
-
-  $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
