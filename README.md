@@ -53,7 +53,7 @@ ${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$
 ${{\color{#C2A3A3}{\text{Oh, what's this? It's looking for recruitments for its superhero team? }}}}$
 <br>
 ${{\color{#C2A3A3}{\text{How cute!! I think you should click on it if you're interested. Just saying.....}}}}$
-    <th><a href="https://github.com/pt-fandom"> <img src="https://github.com/user-attachments/assets/d888275f-a770-4fbf-b1f7-c20390f885e7" width="20%" /></a></th>
+    <th><a href="https://github.com/pt-fandom"> <img src="https://github.com/user-attachments/assets/d888275f-a770-4fbf-b1f7-c20390f885e7" width="200" /></a></th>
   </tr>
 </table>
 </div>
