@@ -43,8 +43,22 @@ ${{\color{#fff6c1}{\text{---ᓚᘏᗢ---}}}}$
 
 </div>
 
+<br>
+<br>
+
+<p align="center"><img src="https://github.com/user-attachments/assets/d888275f-a770-4fbf-b1f7-c20390f885e7"  align="right" width="27%" /></p>
+<br>
+<br>
+<div align="center"> 
+  ${{\color{#FF557A}{\text{HOLY SHIT A WILD RACCOON!!!! QUICK GET IT AWAY! }}}}$
+  <br>
+${{\color{#fff1a1}{\text{Oh, what's this? It's looking for recruitments for its superhero team? }}}}$
+<br>
+${{\color{#55b2ff}{\text{How cute!! I think you should click on it if you're interested. Just saying.....}}}}$
+
+  
 
 
+<br>
 
-</div>
-
+  $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
