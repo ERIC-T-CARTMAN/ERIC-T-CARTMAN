@@ -19,7 +19,7 @@
      <summary>$\color{#8cf3f7}{\textsf{ㅤㅤㅤㅤㅤ♛  AWARDSㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
     <br>
   <div align="center">
-${{\color{#fff1a1}{\text{Pony Town'S }}}}$ 
+${{\color{#fff1a1}{\text{Pony Town's}}}}$ 
 ${{\color{#FF557A}{\text{Eric Cartman }}}}$ 
 <br>
 <a href="https://github.com/pt-everypony">pt-everypony</a>
