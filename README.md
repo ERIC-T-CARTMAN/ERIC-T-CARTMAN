@@ -22,7 +22,7 @@
 ${{\color{#fff1a1}{\text{Pony Town's}}}}$ 
 ${{\color{#FF557A}{\text{Eric Cartman }}}}$ 
 <br>
-<a href="https://github.com/pt-everypony">pt-everypony</a>
+<a href="https://github.com/pt-everypony">pt-everypony</a> 𓂃 <a href="https://github.com/PonyTown-collective">PonyTown-collective</a>
     <br>
   </div>
   </details>
