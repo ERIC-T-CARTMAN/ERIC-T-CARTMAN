@@ -14,6 +14,22 @@
 </p>
 <br>
 <br>
+<div align="center">
+   <details>
+     <summary>$\color{#8cf3f7}{\textsf{ㅤㅤㅤㅤㅤ♛  AWARDSㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
+    <br>
+  <div align="center">
+${{\color{#fff1a1}{\text{Pony Town'S }}}}$ 
+${{\color{#FF557A}{\text{Eric Cartman }}}}$ 
+<br>
+<a href="https://github.com/pt-everypony">pt-everypony</a>
+    
+    <br>
+  </div>
+  </details>
+</div>
+<br>
+<br>
 <p align="center"><img src="https://github.com/user-attachments/assets/98bf9ad2-5fe8-40e5-af92-649c9fc6b5f1"  align="left" width="20%" /></p>
 
 <div align="center">
