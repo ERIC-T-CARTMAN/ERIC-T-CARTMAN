@@ -22,7 +22,7 @@
 ${{\color{#fff1a1}{\text{Pony Town's}}}}$ 
 ${{\color{#FF557A}{\text{Eric Cartman }}}}$ 
 <br>
-<a href="https://github.com/pt-everypony">pt-everypony</a> 𓂃 <a href="https://github.com/PonyTown-collective">PonyTown-collective</a> 𓂃 <a href="https://github.com/THE-TEMPIST">THE-TEMPIST</a> 𓂃 <a href="https://github.com/Knox-Event">Knox-Event</a> 𓂃 <a href="https://github.com/Bunny-town">Bunny-town</a> 𓂃 <a href="https://github.com/pts-r0ttingeyes">pts-r0ttingeyes</a>
+<a href="https://github.com/pt-everypony">pt-everypony</a> 𓂃 <a href="https://github.com/PonyTown-collective">PonyTown-collective</a> 𓂃 <a href="https://github.com/THE-TEMPIST">THE-TEMPIST</a> 𓂃 <a href="https://github.com/Knox-Event">Knox-Event</a> 𓂃 <a href="https://github.com/Bunny-town">Bunny-town</a> 𓂃 <a href="https://github.com/pts-r0ttingeyes">pts-r0ttingeyes</a> 𓂃 <a href="https://github.com/pt-fashion">pt-fashion</a>
     <br>
   </div>
   </details>
